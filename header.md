@@ -1,4 +1,4 @@
-# header
+# `header` block
 
 This block is, as one would imagine, the top part of the page. Below is a screenshot of a specific instance of the header.  It contains several sub-parts, such as:
 
