@@ -1,11 +1,3 @@
 # Home
 
-This page provides information for the Digital Reports.
-
-How to start a [[New Digital Report]]
-
-[[Block overview]]
-
-
-***
-
+All information has been migrated to our own Redmine wiki (look for the "Digital Reports" project).
